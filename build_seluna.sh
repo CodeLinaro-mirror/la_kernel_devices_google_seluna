@@ -1,7 +1,7 @@
 #!/bin/bash
 # SPDX-License-Identifier: GPL-2.0
 #
-# Generate GKI kernel and Eos-specific kernel binaries
+# Generate GKI kernel and Seluna-specific kernel binaries
 
 DEVICE_KERNEL_BUILD_CONFIG="private/devices/google/seluna/build.config.seluna" \
   BUILD_KERNEL=${BUILD_KERNEL:-1} \
