@@ -9,6 +9,8 @@
 #include "eos-uwb-v2.dtsi"
 #include "eos-crown.dtsi"
 #include "agumon-nff-v1.0-bt.dtsi"
+#include "agumon-wifi-nff-v1.0.dtsi"
+#include "agumon-sdhc.dtsi"
 
 &mcu {
 	board_type = "agumon_nff1";
