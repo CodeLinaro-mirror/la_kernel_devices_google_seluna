@@ -47,3 +47,15 @@
 	cdc-mic-bias-supply = <&L19A>;
 	qcom,cdc-mic-bias-voltage = <1800000 1800000>;
 };
+
+&bluetooth {
+    status = "disabled";
+};
+
+&icnss {
+    status = "disabled";
+};
+
+&monaco_snd {
+    qcom,wcn-btfm = <0>;
+};
