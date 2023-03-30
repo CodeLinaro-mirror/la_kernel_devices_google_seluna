@@ -1,7 +1,9 @@
 # SPDX-License-Identifier: GPL-2.0
 
 seluna_lte_overlays := \
-	agumon-nff-v1.0-overlay.dtbo
+	agumon-nff-v1.0-overlay.dtbo \
+	agumon-selene-nff-p1-overlay.dtbo \
+	agumon-selene-nff-p1.1-overlay.dtbo
 
 seluna_lte_dtb := ../google-dts-base/sw5100.dtb
 
