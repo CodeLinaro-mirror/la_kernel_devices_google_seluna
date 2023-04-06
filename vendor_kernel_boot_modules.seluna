@@ -24,3 +24,4 @@ google-charger.ko
 msm_gpi.ko
 i2c-msm-geni.ko
 touch_nt38350.ko
+nitrous.ko

@@ -51,4 +51,5 @@ private/google-modules/sound/mcu_mic_codec
 private/google-modules/nfc/nxp/snxxx
 private/google-modules/uwb/nxp/sr100
 private/google-modules/touch/novatek_touch/nt38350
+private/msm-google-modules/bt/nitrous
 "
