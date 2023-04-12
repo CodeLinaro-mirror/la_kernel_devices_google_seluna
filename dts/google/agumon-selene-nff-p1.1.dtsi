@@ -10,11 +10,11 @@
 #include "eos-crown.dtsi"
 
 &mcu {
-	board_type = "agumon_p1";
+	board_type = "agumon_p11";
 };
 
 &sensorhub {
-	sensorhub,firmware = "mcu_agumon_p1.bin";
+	sensorhub,firmware = "mcu_agumon_p11.bin";
 };
 
 &pm5100_l20 {
