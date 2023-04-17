@@ -1,8 +1,10 @@
 // SPDX-License-Identifier: GPL-2.0
 
+#include "seluna-bt.dtsi"
+
 &tlmm {
 	bt_pins {
-		bt_reg_on: bt-reg-on {
+		bt_reg_on_aug: bt-reg-on-aug {
 			mux {
 				pins = "gpio100";
 				function = "gpio";
@@ -13,51 +15,19 @@
 				bias-disable;
 			};
 		};
-		bt_dev_wake: bt-dev-wake {
-			mux {
-				pins = "gpio108";
-				function = "gpio";
-			};
-			config {
-				pins = "gpio108";
-				drive-strength = <2>;
-				bias-disable;
-			};
-		};
-		bt_host_wake: bt-host-wake {
-			mux {
-				pins = "gpio25";
-				function = "gpio";
-			};
-			config {
-				pins = "gpio25";
-				drive-strength = <2>;
-				bias-disable;
-			};
-		};
-
 	};
 };
 
 &soc {
-	rfkill {
-		compatible = "brcm,rfkill";
+    rfkill0: rfkill {
 		gpios = <&tlmm 100 0     /* BT_REG_ON */ >;
 		pinctrl-names = "default";
-		pinctrl-0 = <&bt_reg_on>;
-	};
-	btbcm: btbcm {
-		compatible = "goog,nitrous";
-		pinctrl-0 = <&bt_reg_on &bt_dev_wake &bt_host_wake>;
-		pinctrl-names = "default";
-		power-gpios = <&tlmm 100 GPIO_ACTIVE_HIGH>;
-		host-wakeup-gpios = <&tlmm 25 GPIO_ACTIVE_HIGH>;
-		device-wakeup-gpios = <&tlmm 108 GPIO_ACTIVE_HIGH>;
-		status = "okay";
+		pinctrl-0 = <&bt_reg_on_aug>;
 	};
 };
 
-&qupv3_se5_4uart {
-	qcom,auto-suspend-disable;
-	status = "ok";
+&btbcm {
+	pinctrl-0 = <&bt_reg_on_aug &bt_dev_wake &bt_host_wake>;
+	pinctrl-names = "default";
+	power-gpios = <&tlmm 100 GPIO_ACTIVE_HIGH>;
 };

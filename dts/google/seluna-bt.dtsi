@@ -1,0 +1,63 @@
+// SPDX-License-Identifier: GPL-2.0
+
+&tlmm {
+	bt_pins {
+		bt_reg_on: bt-reg-on {
+			mux {
+				pins = "gpio94";
+				function = "gpio";
+			};
+			config {
+				pins = "gpio94";
+				drive-strength = <2>;
+				bias-disable;
+			};
+		};
+		bt_dev_wake: bt-dev-wake {
+			mux {
+				pins = "gpio108";
+				function = "gpio";
+			};
+			config {
+				pins = "gpio108";
+				drive-strength = <2>;
+				bias-disable;
+			};
+		};
+		bt_host_wake: bt-host-wake {
+			mux {
+				pins = "gpio25";
+				function = "gpio";
+			};
+			config {
+				pins = "gpio25";
+				drive-strength = <2>;
+				bias-disable;
+			};
+		};
+
+	};
+};
+
+&soc {
+	rfkill {
+		compatible = "brcm,rfkill";
+		gpios = <&tlmm 94 0     /* BT_REG_ON */ >;
+		pinctrl-names = "default";
+		pinctrl-0 = <&bt_reg_on>;
+	};
+	btbcm: btbcm {
+		compatible = "goog,nitrous";
+		pinctrl-0 = <&bt_reg_on &bt_dev_wake &bt_host_wake>;
+		pinctrl-names = "default";
+		power-gpios = <&tlmm 94 GPIO_ACTIVE_HIGH>;
+		host-wakeup-gpios = <&tlmm 25 GPIO_ACTIVE_HIGH>;
+		device-wakeup-gpios = <&tlmm 108 GPIO_ACTIVE_HIGH>;
+		status = "okay";
+	};
+};
+
+&qupv3_se5_4uart {
+	qcom,auto-suspend-disable;
+	status = "ok";
+};

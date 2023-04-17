@@ -8,6 +8,7 @@
 #include "eos-nfc-v2.dtsi"
 #include "eos-uwb-v2.dtsi"
 #include "eos-crown.dtsi"
+#include "seluna-bt.dtsi"
 
 &mcu {
 	board_type = "agumon_p1";
