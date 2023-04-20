@@ -2,7 +2,7 @@
 
 #include "../google-dts-base/sw5100-rt595.dtsi"
 #include "eos-common.dtsi"
-#include "eos-haptics-v2.dtsi"
+#include "seluna-haptics-p1.1.dtsi"
 #include "../google-dts-base/sw5100-mcu.dtsi"
 #include "../google-dts-base/sw5100-nanohub.dtsi"
 #include "eos-nfc-v2.dtsi"
