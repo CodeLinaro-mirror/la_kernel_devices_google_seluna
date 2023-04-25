@@ -22,6 +22,8 @@ MKDTIMG_DTBOS="
 
 FILES+=""
 
+MODULES_RECOVERY_LIST=private/devices/google/seluna/vendor_kernel_boot_recovery_modules.seluna
+
 # Concatenate vendor_kernel_boot_modules.sw5100 (platform common) and vendor_kernel_boot_modules.seluna (device specified) into one file
 append_cmd POST_KERNEL_BUILD_CMDS "concat_vendor_kernel_boot_modules"
 function concat_vendor_kernel_boot_modules() {
