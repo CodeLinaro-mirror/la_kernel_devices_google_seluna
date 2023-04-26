@@ -7,8 +7,9 @@
 #include "../google-dts-base/sw5100-nanohub.dtsi"
 #include "eos-nfc-v2.dtsi"
 #include "eos-uwb-v2.dtsi"
-#include "eos-crown.dtsi"
+#include "seluna-crown-p1.1.dtsi"
 #include "seluna-bt.dtsi"
+
 &mcu {
 	board_type = "agumon_p11";
 };
