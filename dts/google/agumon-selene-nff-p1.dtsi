@@ -9,6 +9,8 @@
 #include "eos-uwb-v2.dtsi"
 #include "seluna-crown-p1.dtsi"
 #include "seluna-bt.dtsi"
+#include "agumon-wifi-nff-p1.dtsi"
+#include "agumon-sdhc.dtsi"
 
 &mcu {
 	board_type = "agumon_p1";

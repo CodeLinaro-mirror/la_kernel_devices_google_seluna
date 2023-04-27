@@ -52,4 +52,9 @@ private/google-modules/rotary-encoders/ots_pat9126
 private/google-modules/sound/mcu_mic_codec
 private/google-modules/touch/novatek_touch/nt38350
 private/google-modules/uwb/nxp/sr100
+private/google-modules/wlan/syna/dhd4381
+"
+
+UNSTRIPPED_MODULES="
+synadhd4381.ko
 "
