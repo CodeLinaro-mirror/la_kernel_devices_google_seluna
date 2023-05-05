@@ -7,18 +7,20 @@
 
 #include "selene-boe-display.dtsi"
 #include "luna-boe-display.dtsi"
-#include "eos-touch.dtsi"
+#include "seluna-touch.dtsi"
 
 &dsi_wj013pgm_amoled_12_cmd {
 	qcom,panel-supply-entries = <&dsi_panel_pwr_supply_nolab_amoled>;
 	qcom,platform-reset-gpio = <&pm5100_gpios 2 0>;
 	qcom,platform-reset-gpio-always-on;
+	touch,firmware = "novatek_ts_fw_boe_selene.bin";
 };
 
 &dsi_wj014sgm_amoled_14_cmd {
 	qcom,panel-supply-entries = <&dsi_panel_pwr_supply_nolab_amoled>;
 	qcom,platform-reset-gpio = <&pm5100_gpios 2 0>;
 	qcom,platform-reset-gpio-always-on;
+	touch,firmware = "novatek_ts_fw_boe_luna.bin";
 };
 
 &sde_dsi {
