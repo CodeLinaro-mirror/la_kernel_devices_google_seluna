@@ -50,9 +50,10 @@
 		compatible = "goog,nitrous";
 		pinctrl-0 = <&bt_reg_on &bt_dev_wake &bt_host_wake>;
 		pinctrl-names = "default";
-		power-gpios = <&tlmm 94 GPIO_ACTIVE_HIGH>;
-		host-wakeup-gpios = <&tlmm 25 GPIO_ACTIVE_HIGH>;
-		device-wakeup-gpios = <&tlmm 108 GPIO_ACTIVE_HIGH>;
+		power-gpios = <&tlmm 94 0>;
+		host-wakeup-gpios = <&tlmm 25 0>;
+		device-wakeup-gpios = <&tlmm 108 0>;
+		wake-polarity = <0>; /* 0 - active low, 1 - active high */
 		status = "okay";
 	};
 };
