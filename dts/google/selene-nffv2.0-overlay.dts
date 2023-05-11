@@ -3,7 +3,7 @@
 /dts-v1/;
 /plugin/;
 
-#include "agumon-selene-nff-p1.dtsi"
+#include "selene-nff-v2.0.dtsi"
 
 / {
 	model = "Google Selene NFFV2.0";

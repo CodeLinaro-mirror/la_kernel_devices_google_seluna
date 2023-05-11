@@ -3,7 +3,7 @@
 /dts-v1/;
 /plugin/;
 
-#include "agumon-selene-nff-p1.1.dtsi"
+#include "selene-nff-v2.1.dtsi"
 
 / {
 	model = "Google Helios NFFV2.1";
