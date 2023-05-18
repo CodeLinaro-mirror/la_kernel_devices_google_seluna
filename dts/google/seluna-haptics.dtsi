@@ -183,12 +183,12 @@
 
 &bolero {
 	cs40l26_codec: cs40l26-codec {
-		compatible = "qcom,cs40l26-codec";
+		status = "ok";
 	};
 };
 
 &monaco_snd {
-	qcom,cs40l26-codec = <1>;
+	qcom,cs40l26-codec-sec-mi2s = <1>;
 	qcom,sec-mi2s-gpios = <&cc_sec_mi2s_gpios>;
 
 	asoc-codec  = <&stub_codec>, <&bolero>,
