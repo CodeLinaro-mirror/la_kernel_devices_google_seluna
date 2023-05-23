@@ -53,7 +53,7 @@
 		power-gpios = <&tlmm 94 0>;
 		host-wakeup-gpios = <&tlmm 25 0>;
 		device-wakeup-gpios = <&tlmm 108 0>;
-		wake-polarity = <0>; /* 0 - active low, 1 - active high */
+		wake-polarity = <1>; /* 0 - active low, 1 - active high */
 		status = "okay";
 	};
 };
