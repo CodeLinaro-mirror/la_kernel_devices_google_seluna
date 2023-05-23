@@ -69,5 +69,8 @@
 &monaco_snd {
 	qcom,wcn-btfm = <0>;
 
+	qcom,mi2s-audio-intf = <1>;
+	qcom,pri-mi2s-gpios = <&cc_pri_mi2s_gpios>;
+
 	qcom,cdc-dmic01-gpios = <&cdc_dmic01_gpios>;
 };

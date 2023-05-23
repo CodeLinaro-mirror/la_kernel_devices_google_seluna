@@ -2,7 +2,6 @@
 
 #include "../google-dts-base/sw5100-rt595.dtsi"
 #include "eos-common.dtsi"
-#include "seluna-haptics.dtsi"
 #include "../google-dts-base/sw5100-mcu.dtsi"
 #include "../google-dts-base/sw5100-nanohub.dtsi"
 #include "eos-nfc-v2.dtsi"
@@ -12,6 +11,8 @@
 #include "seluna-bt.dtsi"
 #include "agumon-wifi-nff-p1.dtsi"
 #include "agumon-sdhc.dtsi"
+#include "seluna-haptics.dtsi"
+#include "seluna-audio-p1.dtsi"
 
 &mcu {
 	board_type = "selene_p1";
@@ -64,10 +65,6 @@
 
 &icnss {
 	status = "disabled";
-};
-
-&monaco_snd {
-	qcom,wcn-btfm = <0>;
 };
 
 &qupv3_se7_2uart_a {
