@@ -4,14 +4,26 @@ seluna_lte_overlays := \
 	agumon-nff-v1.0-overlay.dtbo \
 	agumon-selene-nff-p1-overlay.dtbo \
 	agumon-selene-nff-p1.1-overlay.dtbo \
-	selene-nffv2.0-overlay.dtbo \
-	selene-nffv2.1-overlay.dtbo
+	selene-nff-v2.0-overlay.dtbo \
+	selene-nff-v2.1-overlay.dtbo \
+	luna-nff-v2.0-overlay.dtbo \
+	luna-nff-v2.1-overlay.dtbo \
+	selene-proto-v1.0-overlay.dtbo \
+	selene-proto-v1.1-overlay.dtbo \
+	luna-proto-v1.0-overlay.dtbo \
+	luna-proto-v1.1-overlay.dtbo
 
 seluna_lte_dtb := ../google-dts-base/sw5100.dtb
 
 seluna_btwifi_overlays := \
-	helios-nffv2.0-overlay.dtbo \
-	helios-nffv2.1-overlay.dtbo
+	helios-nff-v2.0-overlay.dtbo \
+	helios-nff-v2.1-overlay.dtbo \
+	sol-nff-v2.0-overlay.dtbo \
+	sol-nff-v2.1-overlay.dtbo \
+	helios-proto-v1.0-overlay.dtbo \
+	helios-proto-v1.1-overlay.dtbo \
+	sol-proto-v1.0-overlay.dtbo \
+	sol-proto-v1.1-overlay.dtbo
 
 seluna_btwifi_dtb := ../google-dts-base/sw5100-btwifi.dtb
 
