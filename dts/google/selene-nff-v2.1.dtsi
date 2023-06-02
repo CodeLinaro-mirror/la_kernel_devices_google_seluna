@@ -5,7 +5,7 @@
 #include "../google-dts-base/sw5100-mcu.dtsi"
 #include "../google-dts-base/sw5100-nanohub.dtsi"
 #include "eos-nfc-v2.dtsi"
-#include "eos-uwb-v2.dtsi"
+#include "seluna-uwb.dtsi"
 #include "selene-boe-display.dtsi"
 #include "seluna-crown-p1.1.dtsi"
 #include "seluna-bt.dtsi"

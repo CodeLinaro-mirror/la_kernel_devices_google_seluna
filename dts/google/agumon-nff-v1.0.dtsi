@@ -6,12 +6,12 @@
 #include "../google-dts-base/sw5100-mcu.dtsi"
 #include "../google-dts-base/sw5100-nanohub.dtsi"
 #include "eos-nfc-v2.dtsi"
-#include "eos-uwb-v2.dtsi"
 #include "selene-boe-display.dtsi"
 #include "seluna-crown-p1.dtsi"
 #include "agumon-nff-v1.0-bt.dtsi"
 #include "agumon-wifi-nff-v1.0.dtsi"
 #include "agumon-sdhc.dtsi"
+#include "seluna-uwb.dtsi"
 
 &mcu {
 	board_type = "agumon_nff1";
