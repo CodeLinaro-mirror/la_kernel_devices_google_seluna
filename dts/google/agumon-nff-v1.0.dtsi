@@ -1,17 +1,17 @@
 // SPDX-License-Identifier: GPL-2.0
 
 #include "../google-dts-base/sw5100-rt595.dtsi"
-#include "eos-common.dtsi"
+#include "seluna-common.dtsi"
 #include "seluna-haptics.dtsi"
 #include "../google-dts-base/sw5100-mcu.dtsi"
 #include "../google-dts-base/sw5100-nanohub.dtsi"
 #include "eos-nfc-v2.dtsi"
-#include "selene-boe-display.dtsi"
 #include "seluna-crown-p1.dtsi"
 #include "agumon-nff-v1.0-bt.dtsi"
 #include "agumon-wifi-nff-v1.0.dtsi"
 #include "agumon-sdhc.dtsi"
 #include "seluna-uwb.dtsi"
+#include "eos-sde-display.dtsi"
 
 &mcu {
 	board_type = "agumon_nff1";
@@ -47,12 +47,6 @@
 	pinctrl-1 = <&sde_dsi_default &sde_te_suspend>;
 };
 
-&dsi_wj013pgm_amoled_12_cmd {
-	qcom,panel-supply-entries = <&dsi_panel_pwr_supply_nolab_amoled>;
-	qcom,platform-reset-gpio = <&pm5100_gpios 2 0>;
-	qcom,platform-reset-gpio-always-on;
-};
-
 &besbev_codec {
 	cdc-mic-bias-supply = <&L19A>;
 	qcom,cdc-mic-bias-voltage = <1800000 1800000>;
@@ -73,4 +67,51 @@
 	qcom,pri-mi2s-gpios = <&cc_pri_mi2s_gpios>;
 
 	qcom,cdc-dmic01-gpios = <&cdc_dmic01_gpios>;
+};
+
+// This is a workaround to make Agumon board support Eos panels.
+// Since we shouldn't have Eos panel dt in Seluna project, we
+// need to manually add eos panel config to Agumon board.
+
+&sde_dsi {
+	qcom,dsi-default-panel = <&dsi_wf012fb_amoled_12_cmd>;
+};
+
+&dsi_wf012fb_amoled_12_cmd {
+	qcom,panel-supply-entries = <&dsi_panel_pwr_supply_nolab_amoled>;
+	qcom,platform-reset-gpio = <&pm5100_gpios 2 0>;
+	qcom,platform-reset-gpio-always-on;
+	touch,firmware = "novatek_ts_fw_boe.bin";
+};
+
+&dsi_amb120dd01_amoled_12_cmd {
+	qcom,panel-supply-entries = <&dsi_panel_pwr_supply_nolab_amoled>;
+	qcom,platform-reset-gpio = <&pm5100_gpios 2 0>;
+	qcom,platform-reset-gpio-always-on;
+	touch,firmware = "novatek_ts_fw_sdc.bin";
+};
+
+&dsi_amb120dd01_evt1_amoled_12_cmd {
+	qcom,panel-supply-entries = <&dsi_panel_pwr_supply_nolab_amoled>;
+	qcom,platform-reset-gpio = <&pm5100_gpios 2 0>;
+	qcom,platform-reset-gpio-always-on;
+	touch,firmware = "novatek_ts_fw_sdc_rot.bin";
+};
+
+&novatek {
+	panel = <&dsi_wf012fb_amoled_12_cmd
+		&dsi_amb120dd01_amoled_12_cmd
+		&dsi_amb120dd01_evt1_amoled_12_cmd
+		&dsi_wj013pgm_amoled_12_cmd
+		&dsi_wj014sgm_amoled_14_cmd>;
+};
+
+&qupv3_se1_i2c {
+	pixart_pat9126@75 {
+		display-panels = <&dsi_wf012fb_amoled_12_cmd
+				&dsi_amb120dd01_amoled_12_cmd
+				&dsi_amb120dd01_evt1_amoled_12_cmd
+				&dsi_wj013pgm_amoled_12_cmd
+				&dsi_wj014sgm_amoled_14_cmd>;
+	};
 };

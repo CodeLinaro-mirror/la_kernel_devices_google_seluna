@@ -48,9 +48,7 @@
 		pinctrl-names = "default", "sleep";
 		pinctrl-0 = <&pix_int_active>;
 		pinctrl-1 = <&pix_int_suspend>;
-		display-panels = <&dsi_wf012fb_amoled_12_cmd
-			&dsi_wj013pgm_amoled_12_cmd
-			&dsi_amb120dd01_amoled_12_cmd
-			&dsi_amb120dd01_evt1_amoled_12_cmd>;
+		display-panels = <&dsi_wj013pgm_amoled_12_cmd
+			&dsi_wj014sgm_amoled_14_cmd>;
 	};
 };

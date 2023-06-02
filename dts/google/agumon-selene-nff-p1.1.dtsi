@@ -1,11 +1,10 @@
 // SPDX-License-Identifier: GPL-2.0
 
 #include "../google-dts-base/sw5100-rt595.dtsi"
-#include "eos-common.dtsi"
+#include "seluna-common.dtsi"
 #include "../google-dts-base/sw5100-mcu.dtsi"
 #include "../google-dts-base/sw5100-nanohub.dtsi"
 #include "eos-nfc-v2.dtsi"
-#include "selene-boe-display.dtsi"
 #include "seluna-crown-p1.1.dtsi"
 #include "seluna-bt.dtsi"
 #include "agumon-wifi-nff-p1.1.dtsi"
@@ -46,12 +45,6 @@
 &sde_dsi {
 	pinctrl-0 = <&sde_dsi_default &sde_te_active>;
 	pinctrl-1 = <&sde_dsi_default &sde_te_suspend>;
-};
-
-&dsi_wj013pgm_amoled_12_cmd {
-	qcom,panel-supply-entries = <&dsi_panel_pwr_supply_nolab_amoled>;
-	qcom,platform-reset-gpio = <&pm5100_gpios 2 0>;
-	qcom,platform-reset-gpio-always-on;
 };
 
 &besbev_codec {
