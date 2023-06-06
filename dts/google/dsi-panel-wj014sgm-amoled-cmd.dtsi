@@ -8,7 +8,7 @@
 	 */
 
 	dsi_wj014sgm_amoled_14_cmd: qcom,mdss_dsi_wj014sgm_amoled_14_cmd {
-		qcom,mdss-dsi-panel-name = "Luna-BOE-WJ014SGM";
+		qcom,mdss-dsi-panel-name = "FL22-BOE-WJ014SGM";
 		qcom,mdss-dsi-panel-type = "dsi_cmd_mode";
 		qcom,mdss-dsi-panel-physical-type = "oled";
 		qcom,mdss-dsi-virtual-channel-id = <0>;

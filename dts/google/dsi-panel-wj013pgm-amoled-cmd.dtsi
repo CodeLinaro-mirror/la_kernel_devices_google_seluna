@@ -8,8 +8,7 @@
 	 */
 
 	dsi_wj013pgm_amoled_12_cmd: qcom,mdss_dsi_wj013pgm_amoled_12_cmd {
-		qcom,mdss-dsi-panel-name =
-			"BOE Selene amoled cmd mode";
+		qcom,mdss-dsi-panel-name = "FSE22-BOE-WJ013PGM";
 		qcom,mdss-dsi-panel-type = "dsi_cmd_mode";
 		qcom,mdss-dsi-panel-physical-type = "oled";
 		qcom,mdss-dsi-virtual-channel-id = <0>;
