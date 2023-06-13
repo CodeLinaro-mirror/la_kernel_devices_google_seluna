@@ -36,3 +36,8 @@
 	#include "qbg-battery-profile-eos-id56-ntc100-311mAh.dtsi"
 	#include "qbg-battery-profile-eos-id15-ntc100-315mAh.dtsi"
 };
+
+&pm5100_charger {
+	/* DCP mode for float chargers */
+	qcom,float-option = <1>;
+};
