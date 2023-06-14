@@ -46,7 +46,6 @@ private/google-modules/bms/misc
 private/msm-google/drivers/power/supply/qcom
 private/google-modules/amplifiers/cs40l26
 private/google-modules/bluetooth/broadcom
-private/google-modules/bluetooth/broadcom/nitrous-pinconf
 private/google-modules/bms
 private/google-modules/modem/modemsmem
 private/google-modules/nanohub
