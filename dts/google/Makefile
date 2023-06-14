@@ -13,9 +13,7 @@ seluna_lte_overlays := \
 	luna-proto-v1.0-overlay.dtbo \
 	luna-proto-v1.1-overlay.dtbo \
 	selene-nff-v2.0-bt-offload-overlay.dtbo \
-	selene-nff-v2.1-bt-offload-overlay.dtbo \
-	selene-proto-v1.0-bt-offload-overlay.dtbo \
-	selene-proto-v1.1-bt-offload-overlay.dtbo
+	selene-nff-v2.1-bt-offload-overlay.dtbo
 
 seluna_lte_dtb := ../google-dts-base/sw5100.dtb
 
