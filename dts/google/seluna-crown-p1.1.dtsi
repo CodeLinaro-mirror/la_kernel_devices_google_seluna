@@ -49,6 +49,7 @@
 		pinctrl-0 = <&pix_int_active>;
 		pinctrl-1 = <&pix_int_suspend>;
 		display-panels = <&dsi_wj013pgm_amoled_12_cmd
-			&dsi_wj014sgm_amoled_14_cmd>;
+			&dsi_wj014sgm_amoled_14_cmd
+			&dsi_amb127fp01_amoled_12_cmd>;
 	};
 };

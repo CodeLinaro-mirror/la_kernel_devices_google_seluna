@@ -103,7 +103,8 @@
 		&dsi_amb120dd01_amoled_12_cmd
 		&dsi_amb120dd01_evt1_amoled_12_cmd
 		&dsi_wj013pgm_amoled_12_cmd
-		&dsi_wj014sgm_amoled_14_cmd>;
+		&dsi_wj014sgm_amoled_14_cmd
+		&dsi_amb127fp01_amoled_12_cmd>;
 };
 
 &qupv3_se1_i2c {
@@ -112,6 +113,7 @@
 				&dsi_amb120dd01_amoled_12_cmd
 				&dsi_amb120dd01_evt1_amoled_12_cmd
 				&dsi_wj013pgm_amoled_12_cmd
-				&dsi_wj014sgm_amoled_14_cmd>;
+				&dsi_wj014sgm_amoled_14_cmd
+				&dsi_amb127fp01_amoled_12_cmd>;
 	};
 };

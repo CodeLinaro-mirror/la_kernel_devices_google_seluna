@@ -6,6 +6,7 @@
 #include "../google-dts-base/sw5100-common-memory.dtsi"
 
 #include "selene-boe-display.dtsi"
+#include "selene-sdc-display.dtsi"
 #include "luna-boe-display.dtsi"
 #include "seluna-touch.dtsi"
 
@@ -23,13 +24,20 @@
 	touch,firmware = "novatek_ts_fw_boe_luna.bin";
 };
 
+&dsi_amb127fp01_amoled_12_cmd {
+	qcom,panel-supply-entries = <&dsi_panel_pwr_supply_nolab_amoled>;
+	qcom,platform-reset-gpio = <&pm5100_gpios 2 0>;
+	qcom,platform-reset-gpio-always-on;
+};
+
 &sde_dsi {
 	qcom,dsi-default-panel = <&dsi_wj013pgm_amoled_12_cmd>;
 };
 
 &novatek {
 	panel = <&dsi_wj013pgm_amoled_12_cmd
-		&dsi_wj014sgm_amoled_14_cmd>;
+		&dsi_wj014sgm_amoled_14_cmd
+		&dsi_amb127fp01_amoled_12_cmd>;
 };
 
 &sw5100_batterydata {
