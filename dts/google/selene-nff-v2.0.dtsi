@@ -14,11 +14,11 @@
 #include "seluna-audio-p1.dtsi"
 
 &mcu {
-	board_type = "selene_p1";
+	board_type = "selene_nff2";
 };
 
 &sensorhub {
-	sensorhub,firmware = "mcu_selene_p1.bin";
+	sensorhub,firmware = "mcu_selene_nff2.bin";
 };
 
 &pm5100_l20 {

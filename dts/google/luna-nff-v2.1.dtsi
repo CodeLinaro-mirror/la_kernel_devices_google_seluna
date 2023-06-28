@@ -14,11 +14,11 @@
 #include "seluna-audio-p1.1.dtsi"
 
 &mcu {
-	board_type = "luna_p1_1";
+	board_type = "luna_nff2_1";
 };
 
 &sensorhub {
-	sensorhub,firmware = "mcu_luna_p1_1.bin";
+	sensorhub,firmware = "mcu_luna_nff2_1.bin";
 };
 
 &pm5100_l20 {
