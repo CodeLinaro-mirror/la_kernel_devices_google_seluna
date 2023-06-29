@@ -15,11 +15,11 @@
 
 
 &mcu {
-	board_type = "selene_p1_1";
+	board_type = "selene_nff2_1";
 };
 
 &sensorhub {
-	sensorhub,firmware = "mcu_selene_p1_1.bin";
+	sensorhub,firmware = "mcu_selene_nff2_1.bin";
 };
 
 &pm5100_l20 {
