@@ -86,5 +86,6 @@
 };
 
 &sensorhub {
+	sensorhub,pmic_irq_enable = <1>;
 	sensorhub,irq1-gpio = <&tlmm 41 0>;
 };
