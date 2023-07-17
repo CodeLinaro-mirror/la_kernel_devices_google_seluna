@@ -3,7 +3,7 @@
 /dts-v1/;
 /plugin/;
 
-#include "luna-nff-v2.1.dtsi"
+#include "luna-proto-v1.1.dtsi"
 
 / {
 	model = "Google Luna Proto 1.1";

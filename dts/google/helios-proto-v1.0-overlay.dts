@@ -3,7 +3,7 @@
 /dts-v1/;
 /plugin/;
 
-#include "selene-nff-v2.0.dtsi"
+#include "selene-proto-v1.0.dtsi"
 
 / {
 	model = "Google Helios Proto 1.0";
