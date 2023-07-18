@@ -90,6 +90,8 @@
 	qcom,wifi-control-func;
 	non-removable;
 	qcom,core_3_0v_support;
+	qcom,vdd-always-on;
+	keep-power-in-suspend;
 	pinctrl-names = "default", "sleep";
 	pinctrl-0 = <&sdc3_clk_on &sdc3_cmd_on &sdc3_data_on>;
 	pinctrl-1 = <&sdc3_clk_off &sdc3_cmd_off &sdc3_data_off>;
