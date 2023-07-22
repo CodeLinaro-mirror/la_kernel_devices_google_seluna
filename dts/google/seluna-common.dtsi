@@ -41,10 +41,8 @@
 };
 
 &sw5100_batterydata {
-	#include "qbg-battery-profile-eos-id100-ntc100-310mAh.dtsi"
-	#include "qbg-battery-profile-eos-id39-ntc100-310mAh.dtsi"
-	#include "qbg-battery-profile-eos-id56-ntc100-311mAh.dtsi"
-	#include "qbg-battery-profile-eos-id15-ntc100-315mAh.dtsi"
+	#include "qbg-battery-profile-placeholder-eos-id100.dtsi"
+	#include "qbg-battery-profile-placeholder-eos-id39.dtsi"
 };
 
 &pm5100_charger {
