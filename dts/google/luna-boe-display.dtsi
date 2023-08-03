@@ -14,13 +14,19 @@
 	 */
 	//qcom,esd-check-enabled;
 
+	qcom,mdss-dsi-t-clk-post = <0x09>;
+	qcom,mdss-dsi-t-clk-pre = <0x0F>;
+
 	qcom,mdss-dsi-display-timings {
 		timing@0 {
-			qcom,mdss-dsi-panel-phy-timings = [00 10 03 03 11 1E 04
-				04 03 02 04 00 0E 09];
 			qcom,display-topology = <1 0 1>;
 			qcom,default-topology-index = <0>;
-			qcom,mdss-dsi-panel-clockrate = <398269440>;
+
+			qcom,mdss-dsi-h-pulse-width = <56>;
+			qcom,mdss-dsi-v-pulse-width = <56>;
+			qcom,mdss-dsi-panel-phy-timings = [00 11 04 04 12 1E 04
+				04 03 02 04 00 0F 09];
+			qcom,mdss-dsi-panel-clockrate = <454671360>;
 		};
 	};
 };

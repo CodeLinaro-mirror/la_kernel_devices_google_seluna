@@ -15,18 +15,18 @@
 	//qcom,esd-check-enabled;
 
 	qcom,mdss-dsi-t-clk-post = <0x09>;
-	qcom,mdss-dsi-t-clk-pre = <0x0D>;
+	qcom,mdss-dsi-t-clk-pre = <0x0F>;
 
 	qcom,mdss-dsi-display-timings {
 		timing@0 {
 			qcom,display-topology = <1 0 1>;
 			qcom,default-topology-index = <0>;
 
-			qcom,mdss-dsi-h-pulse-width = <30>;
-			qcom,mdss-dsi-v-pulse-width = <29>;
-			qcom,mdss-dsi-panel-phy-timings = [00 0E 03 03 11 1D 04
-				04 03 02 04 00 0D 09];
-			qcom,mdss-dsi-panel-clockrate = <342066240>;
+			qcom,mdss-dsi-h-pulse-width = <119>;
+			qcom,mdss-dsi-v-pulse-width = <90>;
+			qcom,mdss-dsi-panel-phy-timings = [00 12 04 04 12 1E 04
+				04 03 02 04 00 0F 09];
+			qcom,mdss-dsi-panel-clockrate = <454760640>;
 		};
 	};
 };
