@@ -2,7 +2,7 @@
 
 /*QBG Profiling Rev. 2.7*/
 
-qcom,qbg-battery-profile-eos-id39 {
+qcom,qbg-battery-profile-placeholder-eos-id39 {
 	qcom,battery-type = "PLACEHOLDER-DO-NOT-SHIP_EOS_ID39K_NTC100K_310MAH";
 	qcom,batt-id-kohm = <39>;
 	qcom,capacity = <318>;
