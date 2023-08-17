@@ -145,7 +145,6 @@
 };
 
 &qupv3_se5_4uart {
-	qcom,auto-suspend-disable;
 	pinctrl-0 = <&qupv3_se5_cts_quiescence &qupv3_se5_rts_quiescence &qupv3_se5_tx_quiescence &qupv3_se5_rx_quiescence>;
 	pinctrl-2 = <&qupv3_se5_cts_quiescence &qupv3_se5_rts_quiescence &qupv3_se5_tx_quiescence &qupv3_se5_rx_quiescence>;
 	pinctrl-3 = <&qupv3_se5_cts_quiescence &qupv3_se5_rts_quiescence &qupv3_se5_tx_quiescence &qupv3_se5_rx_quiescence>;
