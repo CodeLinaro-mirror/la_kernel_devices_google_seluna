@@ -1,0 +1,36 @@
+
+&sw5100_batterydata {
+	#include "qbg-battery-profile-selene-id39.dtsi"
+	#include "qbg-battery-profile-selene-id56.dtsi"
+};
+
+&google_battery {
+		google,chg-battery-capacity = <306>;
+
+		/* charge table */
+		google,chg-temp-limits = <0 100 150 250 410 450>;
+		google,chg-cv-limits = <4480000>;
+		/* units are C rate in percent */
+		google,chg-cc-limits = <
+			41
+			50
+			148
+			164
+			41
+		>;
+};
+
+&google_charger {
+		google,thermal-mitigation = <4000000 3500000 3000000
+						2500000 2000000 1500000
+						1000000 500000>;
+		//google,thermal-pd-wa;
+		google,fv-max-uv = <4480000>;
+		google,chg-termination-5v;
+};
+
+&pm5100_charger {
+	qcom,fv-max-uv = <4480000>;
+	qcom,usb-icl-ua = <600000>;
+	qcom,fcc-max-ua = <500000>;
+};
