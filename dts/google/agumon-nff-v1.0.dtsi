@@ -2,6 +2,7 @@
 
 #include "../google-dts-base/sw5100-rt595.dtsi"
 #include "seluna-common.dtsi"
+#include "seluna-battery-eos-compat.dtsi"
 #include "seluna-haptics.dtsi"
 #include "../google-dts-base/sw5100-mcu.dtsi"
 #include "../google-dts-base/sw5100-nanohub.dtsi"

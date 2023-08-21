@@ -41,12 +41,6 @@
 		&dsi_amb127fp01_amoled_12_cmd>;
 };
 
-&sw5100_batterydata {
-	#include "qbg-battery-profile-placeholder-eos-id39.dtsi"
-	#include "qbg-battery-profile-placeholder-eos-id56.dtsi"
-	#include "qbg-battery-profile-placeholder-eos-id100.dtsi"
-};
-
 &pm5100_charger {
 	/* DCP mode for float chargers */
 	qcom,float-option = <1>;
