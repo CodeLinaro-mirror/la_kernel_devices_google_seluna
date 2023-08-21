@@ -2,7 +2,7 @@
 
 #include "../google-dts-base/sw5100-rt595.dtsi"
 #include "seluna-common.dtsi"
-#include "seluna-battery-eos-compat.dtsi"
+#include "luna-battery.dtsi"
 #include "../google-dts-base/sw5100-mcu.dtsi"
 #include "../google-dts-base/sw5100-nanohub.dtsi"
 #include "eos-nfc-v2.dtsi"
