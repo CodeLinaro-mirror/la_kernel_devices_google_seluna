@@ -9,7 +9,7 @@
 #include "seluna-uwb.dtsi"
 #include "seluna-crown-p1.1.dtsi"
 #include "seluna-bt.dtsi"
-#include "agumon-wifi-nff-p1.1.dtsi"
+#include "seluna-wifi.dtsi"
 #include "agumon-sdhc.dtsi"
 #include "seluna-haptics-p1.1.dtsi"
 #include "seluna-audio-p1.1.dtsi"

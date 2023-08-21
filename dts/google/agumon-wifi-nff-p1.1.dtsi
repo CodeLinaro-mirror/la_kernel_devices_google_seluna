@@ -18,7 +18,7 @@
 			};
 		};
 
-		wl_dev_wake: wl-dev-wake  {
+		wl_dev_wake: wl-dev-wake {
 			mux {
 				pins = "gpio42";
 				function = "gpio";
@@ -43,6 +43,18 @@
 				input-enable;
 			};
 		};
+
+		wl_id0: wl-id0 {
+			mux {
+				pins = "gpio103";
+				function = "gpio";
+			};
+			config {
+				pins = "gpio103";
+				bias-disable;
+				input-enable;
+			};
+		};
 	};
 };
 
@@ -54,6 +66,6 @@
 		wl_host_wake = <&tlmm 8 0>; /* wlan host wake pin */
 		wl_dev_wake = <&tlmm 42 0>; /* wlan dev pin */
 		pinctrl-names = "default";
-		pinctrl-0  = <&wl_reg_on &wl_dev_wake &wl_host_wake>;
+		pinctrl-0  = <&wl_reg_on &wl_dev_wake &wl_host_wake &wl_id0>;
 	};
 };
