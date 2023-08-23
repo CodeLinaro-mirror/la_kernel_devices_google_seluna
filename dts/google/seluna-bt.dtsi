@@ -35,7 +35,17 @@
 				bias-disable;
 			};
 		};
-
+		bt_time_sync: bt-time-sync {
+			mux {
+				pins = "gpio82";
+				function = "gpio";
+			};
+			config {
+				pins = "gpio82";
+				input-enable;
+				bias-disable;
+			};
+		};
 		bt_reg_on_quiescence: bt-reg-on-quiescence {
 			mux {
 				pins = "gpio94";
@@ -133,12 +143,13 @@
 	};
 	btbcm: btbcm {
 		compatible = "goog,nitrous";
-		pinctrl-0 = <&bt_reg_on &bt_dev_wake &bt_host_wake>;
+		pinctrl-0 = <&bt_reg_on &bt_dev_wake &bt_host_wake &bt_time_sync>;
 		pinctrl-1 = <&bt_reg_on_quiescence &bt_dev_wake_quiescence &bt_host_wake_quiescence>;
 		pinctrl-names = "default", "quiescence";
 		power-gpios = <&tlmm 94 0>;
 		host-wakeup-gpios = <&tlmm 25 0>;
 		device-wakeup-gpios = <&tlmm 108 0>;
+		timesync-gpios = <&tlmm 82 0>;
 		wake-polarity = <1>; /* 0 - active low, 1 - active high */
 		status = "okay";
 	};
