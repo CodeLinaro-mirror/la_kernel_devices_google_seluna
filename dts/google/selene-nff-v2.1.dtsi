@@ -67,6 +67,7 @@
 };
 
 &qupv3_se7_2uart_b {
+	qcom,auto-suspend-disable;
 	status = "ok";
 };
 
