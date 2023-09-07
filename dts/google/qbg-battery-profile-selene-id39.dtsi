@@ -20,7 +20,7 @@ qcom,qbg-battery-profile-selene-id39 {
 	qcom,recharge-iterm-ma = <16>;
 
 	qcom,jeita-fcc-ranges = <0  100 125000
-				100 150 150000
+				100 150 175000
 				150 250 450000
 				250 410 500000
 				410 450 125000>;
