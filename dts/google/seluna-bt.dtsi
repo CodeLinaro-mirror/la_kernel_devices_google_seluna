@@ -129,8 +129,17 @@
 				bias-disable;
 			};
 		};
-
-
+		qupv3_se5_socbt_rts: qupv3_se5_socbt_rts {
+			mux {
+				pins = "gpio27";
+				function = "qup05";
+			};
+			config {
+				pins = "gpio27";
+				drive-strength = <2>;
+				bias-pull-up;
+			};
+		};
 	};
 };
 
@@ -157,6 +166,7 @@
 
 &qupv3_se5_4uart {
 	pinctrl-0 = <&qupv3_se5_cts_quiescence &qupv3_se5_rts_quiescence &qupv3_se5_tx_quiescence &qupv3_se5_rx_quiescence>;
+	pinctrl-1 = <&qupv3_se5_cts>, <&qupv3_se5_socbt_rts>, <&qupv3_se5_tx>, <&qupv3_se5_rx>;
 	pinctrl-2 = <&qupv3_se5_cts_quiescence &qupv3_se5_rts_quiescence &qupv3_se5_tx_quiescence &qupv3_se5_rx_quiescence>;
 	pinctrl-3 = <&qupv3_se5_cts_quiescence &qupv3_se5_rts_quiescence &qupv3_se5_tx_quiescence &qupv3_se5_rx_quiescence>;
 	status = "ok";
