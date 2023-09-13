@@ -1,7 +1,7 @@
 
 &sw5100_batterydata {
-	#include "qbg-battery-profile-placeholder-luna-id39.dtsi"
-	#include "qbg-battery-profile-placeholder-luna-id56.dtsi"
+	#include "qbg-battery-profile-luna-id39.dtsi"
+	#include "qbg-battery-profile-luna-id56.dtsi"
 };
 
 &google_battery {
