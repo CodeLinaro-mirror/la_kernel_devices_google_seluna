@@ -1,4 +1,6 @@
 // SPDX-License-Identifier: GPL-2.0
+#include <dt-bindings/interrupt-controller/arm-gic.h>
+#include <dt-bindings/interrupt-controller/irq.h>
 
 &tlmm {
 	bt_pins {
@@ -165,9 +167,11 @@
 };
 
 &qupv3_se5_4uart {
+	interrupts-extended = <&intc GIC_SPI 332 IRQ_TYPE_LEVEL_HIGH>;
 	pinctrl-0 = <&qupv3_se5_cts_quiescence &qupv3_se5_rts_quiescence &qupv3_se5_tx_quiescence &qupv3_se5_rx_quiescence>;
 	pinctrl-1 = <&qupv3_se5_cts>, <&qupv3_se5_socbt_rts>, <&qupv3_se5_tx>, <&qupv3_se5_rx>;
 	pinctrl-2 = <&qupv3_se5_cts_quiescence &qupv3_se5_rts_quiescence &qupv3_se5_tx_quiescence &qupv3_se5_rx_quiescence>;
 	pinctrl-3 = <&qupv3_se5_cts_quiescence &qupv3_se5_rts_quiescence &qupv3_se5_tx_quiescence &qupv3_se5_rx_quiescence>;
+	qcom,wakeup-byte = <0x0>;
 	status = "ok";
 };
