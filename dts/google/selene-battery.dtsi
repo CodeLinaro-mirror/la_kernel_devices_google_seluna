@@ -34,3 +34,7 @@
 	qcom,usb-icl-ua = <600000>;
 	qcom,fcc-max-ua = <500000>;
 };
+
+&pm5100_qbg {
+       qcom,iterm-ma = <40>;
+};
