@@ -1,0 +1,89 @@
+// SPDX-License-Identifier: GPL-2.0
+
+#include "../google-dts-base/sw5100-rt595.dtsi"
+#include "seluna-common.dtsi"
+#include "selene-battery.dtsi"
+#include "../google-dts-base/sw5100-mcu.dtsi"
+#include "../google-dts-base/sw5100-nanohub.dtsi"
+#include "eos-nfc-v2.dtsi"
+#include "seluna-uwb.dtsi"
+#include "seluna-crown-p1.1.dtsi"
+#include "seluna-bt.dtsi"
+#include "seluna-wifi.dtsi"
+#include "agumon-sdhc.dtsi"
+#include "seluna-haptics-p1.1.dtsi"
+#include "seluna-audio-p1.1.dtsi"
+
+&mcu {
+	board_type = "selene_p1_1";
+};
+
+&sensorhub {
+	sensorhub,firmware = "mcu_selene_p1_1.bin";
+};
+
+&pm5100_l20 {
+	regulator-always-on;
+	qcom,init-enable = <1>;
+};
+
+&pm5100_l21 {
+	regulator-always-on;
+	qcom,init-enable = <1>;
+};
+
+&pmx_sde {
+	sde_dsi_default: sde_dsi_default {
+		pinconf {
+			pins = "gpio1", "gpio2";
+			function = "normal";
+			qcom,drive-strength = <PMIC_GPIO_STRENGTH_HIGH>;
+			bias-disable;
+		};
+	};
+};
+
+&sde_dsi {
+	pinctrl-0 = <&sde_dsi_default &sde_te_active>;
+	pinctrl-1 = <&sde_dsi_default &sde_te_suspend>;
+};
+
+&besbev_codec {
+	cdc-mic-bias-supply = <&L19A>;
+	qcom,cdc-mic-bias-voltage = <1800000 1800000>;
+};
+
+&bluetooth {
+	status = "disabled";
+};
+
+&icnss {
+	status = "disabled";
+};
+
+&qupv3_se7_2uart_a {
+	status = "disabled";
+};
+
+&qupv3_se7_2uart_b {
+	qcom,auto-suspend-disable;
+	status = "ok";
+};
+
+&sensorhub_irq1 {
+	mux {
+		pins = "gpio41";
+		function = "gpio";
+	};
+	config {
+		pins = "gpio41";
+		drive-strength = <6>;
+		bias-pull-up;
+		input-enable;
+	};
+};
+
+&sensorhub {
+	sensorhub,pmic_irq_enable = <1>;
+	sensorhub,irq1-gpio = <&tlmm 41 0>;
+};
