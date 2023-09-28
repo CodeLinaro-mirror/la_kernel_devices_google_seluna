@@ -77,9 +77,18 @@
 	};
 };
 
+&soc {
+	wifi_vdd: wifi-vdd-stub {
+		compatible = "qcom,stub-regulator";
+		regulator-name = "wifi_vdd";
+		regulator-min-microvolt = <2900000>;
+		regulator-max-microvolt = <3200000>;
+	};
+};
+
 &sdhc_3 {
 	/* device core power supply for sd card*/
-	vdd-supply = <&L25A>;
+	vdd-supply = <&wifi_vdd>;
 	qcom,vdd-voltage-level = <2900000 3200000>;
 	qcom,vdd-current-level = <200 570000>;
 
@@ -88,7 +97,8 @@
 	qcom,vdd-io-voltage-level = <1800000 1800000>;
 	qcom,vdd-io-current-level = <200 22000>;
 	qcom,wifi-control-func;
-	non-removable;
+	/* non-removable causes errors on mmc0 on CS */
+	//non-removable;
 	qcom,core_3_0v_support;
 	qcom,vdd-always-on;
 	keep-power-in-suspend;
@@ -98,5 +108,5 @@
 	qcom,devfreq,freq-table = <400000 20000000 25000000 50000000 100000000 208000000>;
 	max-frequency = <208000000>;
 	//qcom,bus-speed-mode = "SDR12", "SDR25", "SDR50", "DDR50", "SDR104";
-	status = "disabled";
+	status = "ok";
 };
