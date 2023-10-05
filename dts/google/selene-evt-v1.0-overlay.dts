@@ -3,7 +3,7 @@
 /dts-v1/;
 /plugin/;
 
-#include "selene-proto-v1.1.dtsi"
+#include "selene-evt-v1.0.dtsi"
 
 / {
 	model = "Google Selene EVT 1.0";

@@ -3,7 +3,7 @@
 /dts-v1/;
 /plugin/;
 
-#include "luna-proto-v1.1.dtsi"
+#include "luna-evt-v1.0.dtsi"
 
 / {
 	model = "Google Luna EVT 1.0";
