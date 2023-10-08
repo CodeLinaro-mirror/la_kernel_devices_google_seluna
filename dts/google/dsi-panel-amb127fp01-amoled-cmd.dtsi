@@ -80,15 +80,15 @@
 					15 00 00 00 00 00 02 ff d0 /* Page Select */
 					15 00 00 00 00 00 02 f9 01 /* prevent loading default */
 					15 00 00 00 00 00 02 22 10 /* To prevent ULPS excessive current */
-					15 00 00 00 00 00 02 ff 26 /* Page Select */
-					15 00 00 00 00 00 02 f9 01 /* prevent loading default */
-					15 00 00 00 00 00 02 00 80 /* ACL on */
 					15 00 00 00 00 00 02 ff 10 /* Page select */
 					15 00 00 00 00 00 02 f9 01 /* prevent loading default */
 					15 00 00 00 00 00 02 55 01 /* ACL on */
-					15 00 00 00 00 00 02 82 01 /* ACL on */
 					15 00 00 00 00 00 02 ff 10 /* Page select */
-					15 00 00 00 00 00 02 63 FF /* HBM max DBV */
+					15 00 00 00 00 00 02 63 ff /* HBM max DBV */
+					15 00 00 00 00 00 02 71 82 /* TE follow base frame rate 60 Hz */
+					15 00 00 00 00 00 02 ff 26 /* Page Select */
+					15 00 00 00 00 00 02 f9 01 /* prevent loading default */
+					15 00 00 00 00 00 02 01 01 /* Disabling HBM dynamic ELVSS */
 					15 00 00 00 00 00 02 ff 10 /* Page select */
 					05 00 00 00 64 00 01 11    /* Sleep out, wait 100ms */
 					05 00 00 00 00 00 01 29    /* Disp on */
