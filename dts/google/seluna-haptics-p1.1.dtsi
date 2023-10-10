@@ -53,6 +53,8 @@
 
 		cirrus,vpbr-enable;
 
+		cirrus,pm-active-timeout-ms=<0>;
+
 		cirrus,disable-a2h;
 		cirrus,disable-dvl;
 
