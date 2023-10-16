@@ -106,6 +106,21 @@
 	status = "ok";
 };
 
+&pm5100_gpios {
+	sensorhub_pins {
+		sensorhub_reg_en: sensorhub-reg-en {
+			pinconf {
+				pins = "gpio15";
+				function = "normal";
+				qcom,drive-strength = <PMIC_GPIO_STRENGTH_LOW>;
+				bias-disable;
+				output-low;
+				power-source = <1>;
+			};
+		};
+	};
+};
+
 &sensorhub_irq1 {
 	mux {
 		pins = "gpio41";
@@ -122,4 +137,10 @@
 &sensorhub {
 	sensorhub,pmic_irq_enable = <1>;
 	sensorhub,irq1-gpio = <&tlmm 41 0>;
+	sensorhub,use_reg_en = <1>;
+	sensorhub,reg-en = <&pm5100_gpios 15 0>;
+
+	pinctrl-0 = <&sensorhub_nreset &sensorhub_pmic_irq &sensorhub_boot0
+	             &sensorhub_boot2 &sensorhub_wakeup &sensorhub_irq1
+	             &sensorhub_reg_en>;
 };
