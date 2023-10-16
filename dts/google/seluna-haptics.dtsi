@@ -26,7 +26,6 @@
 				pins = "gpio13";
 				function = "normal";
 				power-source = <1>; /* VREG_L19A */
-				bias-pull-up;
 				output-high;
 			};
 		};
@@ -46,7 +45,7 @@
 		pinctrl-0 = <&cs40l26_reset>, <&cs40l26_interrupt>;
 		interrupt-parent = <&tlmm>;
 		interrupts = <68 IRQ_TYPE_LEVEL_LOW>;
-		reset-gpios = <&pm5100_gpios 13 0>;
+		reset-gpios = <&pm5100_gpios 13 GPIO_ACTIVE_LOW>;
 		VA-supply = <&L19A>;
 
 		cirrus,vibe-state;
