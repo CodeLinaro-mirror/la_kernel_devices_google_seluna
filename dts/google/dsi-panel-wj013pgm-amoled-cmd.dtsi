@@ -86,6 +86,9 @@
 					15 00 00 00 00 00 02 ff 10 /* Page select */
 					15 00 00 00 00 00 02 63 FF /* HBM max DBV */
 					15 00 00 00 00 00 02 71 82 /* TE follow base frame rate 60 Hz */
+					15 00 00 00 00 00 02 76 77 /* Enable skip mode */
+					15 00 00 00 00 00 02 6e 72 /* NBM default 1Hz */
+					15 00 00 00 00 00 02 6f 72 /* AOD default 1Hz */
 					15 00 00 00 00 00 02 ff 10 /* Page select */
 					05 00 00 00 64 00 01 11    /* Sleep out, wait 100ms */
 					05 00 00 00 00 00 01 29    /* Disp on */
@@ -176,11 +179,13 @@
 				];
 				qcom,mdss-dsi-hbm-on-command = [
 					15 00 00 00 00 00 02 ff 10 /* Page select */
+					15 00 00 00 00 00 02 76 76 /* Disable skip mode */
 					15 00 00 00 00 00 02 66 02 /* Enter HBM */
 				];
 				qcom,mdss-dsi-hbm-off-command = [
 					15 00 00 00 00 00 02 ff 10 /* Page select */
-					15 00 00 00 00 00 02 66 00 /* Enter HBM */
+					15 00 00 00 00 00 02 76 77 /* Enable skip mode */
+					15 00 00 00 00 00 02 66 00 /* Leave HBM */
 				];
 			};
 		};
