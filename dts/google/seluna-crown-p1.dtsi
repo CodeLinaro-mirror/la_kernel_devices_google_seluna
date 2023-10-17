@@ -31,7 +31,7 @@
 
 	status = "ok";
 
-	pixart_pat9126@75 {
+	pixart_pat9126: pixart_pat9126@75 {
 		status = "okay";
 		compatible = "pixart,pat9126";
 		reg = <0x75>;

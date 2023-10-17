@@ -49,6 +49,16 @@
 		&dsi_amb127fp01_amoled_12_cmd>;
 };
 
+&soc {
+	petc_if: petc_if@0 {
+		compatible = "google,petc_if";
+		display-panels = <&dsi_wj013pgm_amoled_12_cmd
+			&dsi_wj014sgm_amoled_14_cmd
+			&dsi_amb127fp01_amoled_12_cmd>;
+		clones = <&pixart_pat9126 &pon_hlos>;
+	};
+};
+
 &pm5100_charger {
 	/* DCP mode for float chargers */
 	qcom,float-option = <1>;
