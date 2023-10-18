@@ -137,8 +137,7 @@
 &sensorhub {
 	sensorhub,pmic_irq_enable = <1>;
 	sensorhub,irq1-gpio = <&tlmm 41 0>;
-	sensorhub,use_reg_en = <1>;
-	sensorhub,reg-en = <&pm5100_gpios 15 0>;
+	sensorhub,reg-en-gpio = <&pm5100_gpios 15 0>;
 
 	pinctrl-0 = <&sensorhub_nreset &sensorhub_pmic_irq &sensorhub_boot0
 	             &sensorhub_boot2 &sensorhub_wakeup &sensorhub_irq1
