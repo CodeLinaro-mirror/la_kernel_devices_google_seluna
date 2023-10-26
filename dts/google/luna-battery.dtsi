@@ -7,19 +7,17 @@
 &google_battery {
 		google,chg-battery-capacity = <420>;
 
-		/* charge table */
-		google,chg-temp-limits = <0 100 200 420 460 480 550>;
+		/* charge table - FL22 ESR Rev 7 */
+		google,chg-temp-limits = <0 100 200 420 460>;
 		google,chg-cv-limits = <
-					4350000 4480000
+					4200000 4350000 4480000
 					>;
 		/* units are C rate in percent */
 		google,chg-cc-limits = <
-			50 30
-			70 30
-			120 50
-			100 50
-			50 0
-			30 0
+			50 29 29			// 200mA 100mA
+			70 29 29			// 275mA 100mA
+			120 120 50			// 500mA 200mA
+			100 100 50			// 400mA 200mA
 		>;
 };
 

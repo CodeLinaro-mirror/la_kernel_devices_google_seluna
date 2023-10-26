@@ -1,7 +1,7 @@
 /*QBG Profiling Rev. 2.7*/
 
 qcom,qbg-battery-profile-luna-id56 {
-	qcom,battery-type = "LUNA_ID56K_6661929_GOOGLE_420MAH_AVERAGED_MASTERSLAVE_JUL18TH2023";
+	qcom,battery-type = "LUNA_ID56K_6661929_GOOGLE_420MAH_AVERAGED_MASTERSLAVE_JUL18TH2023_ESR_REV7";
 	qcom,batt-id-kohm = <56>;
 	qcom,capacity = <436>;
 	qcom,max-voltage-uv = <4480000>;
@@ -20,35 +20,25 @@ qcom,qbg-battery-profile-luna-id56 {
 	qcom,recharge-iterm-ma = <21>;
 
 	qcom,jeita-fcc-ranges = <
-				0   100 210000
-				100 200 294000
+				0   100 200000
+				100 200 275000
 				200 420 500000
-				420 460 420000
-				460 480 210000
-				480 550 126000>;
+				420 460 400000>;
 
 	qcom,jeita-fv-ranges = <
-				0   100 4300000
+				0   100 4480000
 				100 200 4480000
 				200 420 4480000
-				420 460 4480000
-				460 480 4300000
-				480 550 4200000>;
+				420 460 4480000>;
 
-	qcom,step-chg-ranges = <
-				3000000  4350000  5000000
-				4350001  4480000  2100000
-				>;
-	qcom,ocv-based-step-chg;
-
-	/* COOL = 10 DegC, WARM = 48 DegC */
-	qcom,jeita-soft-thresholds = <0x2b8a 0x1df3>;
-	/* COLD = 0 DegC, HOT = 55 DegC */
-	qcom,jeita-hard-thresholds = <0x3257 0x0dac>;
-	/* COOL = 12 DegC, WARM = 46 DegC*/
-	qcom,jeita-soft-hys-thresholds = <0x2a0b 0x1201>;
-	qcom,jeita-soft-fcc-ua = <210000 210000>;
-	qcom,jeita-soft-fv-uv = <4350000 4350000>;
+	/* COOL = 10 DegC, WARM = 42 DegC */
+	qcom,jeita-soft-thresholds = <0x2b8a 0x1444>;
+	/* COLD = 0 DegC, HOT = 46 DegC */
+	qcom,jeita-hard-thresholds = <0x3257 0x1201>;
+	/* COOL = 12 DegC, WARM = 44 DegC */
+	qcom,jeita-soft-hys-thresholds = <0x2a0b 0x131C>;
+	qcom,jeita-soft-fcc-ua = <200000 200000>;
+	qcom,jeita-soft-fv-uv = <4200000 4350000>;
 
 	qcom,bp-c-table-0 {
 		qcom,temperature = <25>;
