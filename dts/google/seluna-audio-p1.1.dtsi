@@ -70,6 +70,10 @@
 	};
 };
 
+&besbev_codec {
+	qcom,visense-support = <1>;
+};
+
 &monaco_snd {
 	qcom,wcn-btfm = <0>;
 
@@ -88,6 +92,8 @@
 		"Digital Mic5", "MIC BIAS1",
 		"SPKR_IN", "AUX_OUT",
 		"TX SWR_INPUT", "VA_TX_SWR_CLK",
+		"RX_SWR_TX_PCM_IN0", "RX_MCLK",
+		"RX_SWR_TX_PCM_IN1", "RX_MCLK",
 		"RX_TX DEC0_INP", "TX DEC0 MUX",
 		"RX_TX DEC1_INP", "TX DEC1 MUX",
 		"RX_TX DEC2_INP", "TX DEC2 MUX",

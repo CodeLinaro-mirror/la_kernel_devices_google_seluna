@@ -3,6 +3,10 @@
 #include <dt-bindings/interrupt-controller/irq.h>
 #include "seluna-adsp-bt-lpi_i2s3.dtsi"
 
+&besbev_codec {
+	qcom,visense-support = <1>;
+};
+
 &monaco_snd {
 	qcom,wcn-btfm = <0>;
 
