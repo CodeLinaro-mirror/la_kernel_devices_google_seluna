@@ -57,10 +57,10 @@
 		cirrus,disable-a2h;
 		cirrus,disable-dvl;
 
-		cirrus,bst-dcm-en = <0>;
-		cirrus,vpbr-thld-mv = <3000>;           // 3V
+		cirrus,bst-dcm-en;
+		cirrus,vpbr-thld-uv = <3000000>;        // 3V
 		cirrus,bst-ipk-microamp = <1500000>;    // 1.5A
-		cirrus,boost-ctl-microvolt = <10000000>; // 10V
+		cirrus,bst-ctl-microvolt = <10000000>;  // 10V
 		cirrus,f0-default = <0x258000>;         // 150 Hz
 		cirrus,redc-default = <0x76000>;        // 14.75 Ohm
 
