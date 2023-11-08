@@ -53,6 +53,7 @@ private/google-modules/bluetooth/broadcom
 private/google-modules/bms
 private/google-modules/modem/modemsmem
 private/google-modules/nanohub
+private/msm-google-modules/display
 private/google-modules/nfc/nxp/snxxx
 private/google-modules/rotary-encoders/ots_pat9126
 private/google-modules/sound/mcu_mic_codec
