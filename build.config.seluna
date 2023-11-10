@@ -24,7 +24,8 @@ ${ROOT_DIR}/private/devices/google/seluna/include
 
 FILES+=""
 
-MODULES_RECOVERY_LIST=private/devices/google/seluna/vendor_kernel_boot_recovery_modules.seluna
+# Concatenated with common platform vendor_kernel_boot_recovery modules.
+DEVICE_MODULES_RECOVERY_LIST=private/devices/google/seluna/vendor_kernel_boot_recovery_modules.seluna
 
 # Concatenated with common platform vendor_kernel_boot modules.
 DEVICE_MODULES_LIST=private/devices/google/seluna/vendor_kernel_boot_modules.seluna
