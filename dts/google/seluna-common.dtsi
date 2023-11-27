@@ -84,6 +84,10 @@
 	usb-gate-supported;
 };
 
+&google_hvdcp {
+	status = "okay";
+};
+
 &pm5100_l20 {
 	regulator-always-on;
 	qcom,init-enable = <1>;
