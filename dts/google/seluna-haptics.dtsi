@@ -57,6 +57,8 @@
 		cirrus,disable-a2h;
 		cirrus,disable-dvl;
 
+		cirrus,pwle-zero-cross-en;
+
 		cirrus,bst-dcm-en;
 		cirrus,vpbr-thld-uv = <3000000>;        // 3V
 		cirrus,bst-ipk-microamp = <1500000>;    // 1.5A
