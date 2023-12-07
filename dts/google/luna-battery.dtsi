@@ -19,6 +19,13 @@
 			120 120 50			// 500mA 200mA
 			100 100 50			// 400mA 200mA
 		>;
+
+		/* Time to full (TTF) */
+		google,ttf-temp-idx= <2>;
+		google,ttf-adapter = <2600>;
+		google,ttf-soc-table =  <78 86 96 100>;
+		google,ttf-elap-table = <32 56 84 92>;
+		google,ttf-tier-table = <0 84 90>;
 };
 
 &google_charger {
