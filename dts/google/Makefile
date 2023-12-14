@@ -1,9 +1,6 @@
 # SPDX-License-Identifier: GPL-2.0
 
 seluna_lte_overlays := \
-	agumon-nff-v1.0-overlay.dtbo \
-	agumon-selene-nff-p1-overlay.dtbo \
-	agumon-selene-nff-p1.1-overlay.dtbo \
 	selene-nff-v2.0-overlay.dtbo \
 	selene-nff-v2.1-overlay.dtbo \
 	selene-proto-v1.0-overlay.dtbo \

@@ -1,17 +1,10 @@
 // SPDX-License-Identifier: GPL-2.0
 
 #include "../google-dts-base/sw5100-rt595.dtsi"
-#include "seluna-common.dtsi"
+#include "seluna-common-proto-v1.1.dtsi"
 #include "seluna-battery-eos-compat.dtsi"
 #include "../google-dts-base/sw5100-mcu.dtsi"
-#include "eos-nfc-v2.dtsi"
-#include "seluna-uwb.dtsi"
-#include "seluna-crown-p1.1.dtsi"
-#include "seluna-bt.dtsi"
-#include "agumon-wifi-nff-p1.1.dtsi"
-#include "agumon-sdhc.dtsi"
-#include "seluna-haptics-p1.1.dtsi"
-#include "seluna-audio-p1.1.dtsi"
+#include "seluna-wifi-nff-p1.1.dtsi"
 
 &mcu {
 	board_type = "selene_nff2_1";

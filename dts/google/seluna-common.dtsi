@@ -7,10 +7,14 @@
 #include "../google-dts-base/sw5100-common-memory.dtsi"
 #include "../google-dts-base/sw5100-nanohub.dtsi"
 
+#include "seluna-nfc.dtsi"
 #include "selene-boe-display.dtsi"
 #include "selene-sdc-display.dtsi"
 #include "luna-boe-display.dtsi"
+#include "seluna-bt.dtsi"
+#include "seluna-uwb.dtsi"
 #include "seluna-touch.dtsi"
+#include "seluna-sdhc.dtsi"
 
 &dsi_wj013pgm_amoled_12_cmd {
 	qcom,panel-supply-entries = <&dsi_panel_pwr_supply_nolab_amoled>;
