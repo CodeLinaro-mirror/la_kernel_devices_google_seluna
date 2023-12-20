@@ -18,6 +18,13 @@
 			164
 			41
 		>;
+
+		/* Time to full (TTF) */
+		google,ttf-temp-idx= <2>;
+		google,ttf-adapter = <2600>;
+		google,ttf-soc-table =  <93 96 98 100>;
+		google,ttf-elap-table = <31 62 122 154>;
+		google,ttf-tier-table = <0 90 95>;
 };
 
 &google_charger {
