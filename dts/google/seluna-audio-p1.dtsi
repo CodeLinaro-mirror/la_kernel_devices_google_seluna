@@ -5,6 +5,7 @@
 
 &besbev_codec {
 	qcom,visense-support = <1>;
+	qcom,cam-therm-enabled = <1>;
 };
 
 &monaco_snd {
