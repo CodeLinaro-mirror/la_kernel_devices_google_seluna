@@ -44,5 +44,5 @@
 };
 
 &pm5100_qbg {
-       qcom,iterm-ma = <60>;
+       qcom,iterm-ma = <55>;
 };
