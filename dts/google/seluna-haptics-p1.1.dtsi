@@ -52,7 +52,14 @@
 
 		cirrus,vpbr-enable;
 
-		cirrus,pm-active-timeout-ms=<0>;
+		cirrus,pm-active-timeout-ms=<5>;
+
+		cirrus,dbc-enable;
+		cirrus,dbc-env-rel-coef = <8353728>;
+		cirrus,dbc-rise-headroom = <1909602>;
+		cirrus,dbc-fall-headroom = <1909602>;
+		cirrus,dbc-tx-lvl-thresh-fs = <2516583>;
+		cirrus,dbc-tx-lvl-hold-off-ms = <0>;
 
 		cirrus,disable-a2h;
 		cirrus,disable-dvl;
