@@ -64,6 +64,11 @@
 		cirrus,disable-a2h;
 		cirrus,disable-dvl;
 
+		cirrus,dc-wd-enable;
+		cirrus,dc-wd-thld = <8>; // 8 * 2.5 % = 20%
+		cirrus,dc-wd-dur = <3>;  // [0 1 1] is the reserved enum for 195 ms
+		cirrus,dc-wd-mute;       // Mute mode - remove for normal mode
+
 		cirrus,pwle-zero-cross-en;
 
 		cirrus,bst-dcm-en;
