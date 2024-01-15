@@ -41,9 +41,11 @@
 		pixart,vld-supply = <&L28A>; /* VLD: L28 */
 		pixart,vld-active-load = <11000>;
 		pixart,vld-sleep-load = <350>;
+		pixart,vld-voltage = <3000000>;
 		pixart,vdd-supply = <&L20A>; /* VDD: L20 */
 		pixart,vdd-active-load = <11000>;
 		pixart,vdd-sleep-load = <350>;
+		pixart,vdd-voltage = <1800000>;
 		pixart,irq-gpio = <&tlmm 33 IRQ_TYPE_LEVEL_LOW>;
 		pinctrl-names = "default", "sleep";
 		pinctrl-0 = <&pix_int_active>;
