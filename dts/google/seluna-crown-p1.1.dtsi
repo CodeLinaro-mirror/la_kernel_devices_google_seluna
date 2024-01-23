@@ -53,6 +53,7 @@
 		display-panels = <&dsi_wj013pgm_amoled_12_cmd
 			&dsi_wj014sgm_amoled_14_cmd
 			&dsi_amb127fp01_amoled_12_cmd
-			&dsi_amb127fp01_proto_amoled_12_cmd>;
+			&dsi_amb127fp01_proto_amoled_12_cmd
+			&dsi_sim_panel_cmd>;
 	};
 };
