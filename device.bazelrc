@@ -1,0 +1,5 @@
+# SPDX-License-Identifier: GPL-2.0-or-later
+#
+# Copyright (C) 2024 Google LLC
+
+build:seluna --//private/google-modules/soc/msm:msm_kernel_build=//private/devices/google/seluna:sw5100_seluna
