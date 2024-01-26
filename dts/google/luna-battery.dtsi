@@ -14,10 +14,10 @@
 					>;
 		/* units are C rate in percent */
 		google,chg-cc-limits = <
-			50 29 29			// 200mA 100mA
-			70 29 29			// 275mA 100mA
-			120 120 50			// 500mA 200mA
-			100 100 50			// 400mA 200mA
+			48 24 24			// 200mA 100mA
+			66 24 24			// 275mA 100mA
+			120 120 48			// 500mA 200mA
+			96 96 48			// 400mA 200mA
 		>;
 
 		/* Time to full (TTF) */
