@@ -1,0 +1,77 @@
+# SPDX-License-Identifier: GPL-2.0-or-later
+
+load(
+    "//private/google-modules/soc/msm:pixel_watch_utils.bzl",
+    "define_sw5100_pixel_watch",
+)
+
+filegroup(
+    name = "seluna.dt-bindings",
+    srcs = glob([
+        "include/**",
+    ]),
+    visibility = [
+        "//private/devices/google/seluna/dts:__pkg__",
+    ],
+)
+
+SELUNA_EXTERNAL_MODULES = [
+    "//private/google-modules/amplifiers/cs40l26",
+    "//private/google-modules/bluetooth/broadcom",
+    "//private/google-modules/rotary-encoders/ots_pat9126",
+    "//private/google-modules/rotary-encoders/petc_input_filter",
+    "//private/google-modules/touch/novatek_nt38360/nt383x0:touch_nt383x0",
+    "//private/google-modules/uwb/nxp/sr100",
+    "//private/google-modules/wlan/syna/dhd4381",
+    # TODO: Enable once smblite-shim is fully supported "//private/google-modules/soc/msm/drivers/power/supply/google:google-smblite-hvdcp",
+]
+
+SELUNA_GKI_MODULES = [
+]
+
+SELUNA_DTBS = [
+    "google-dts-base/sw5100.dtb",
+    "google-dts-base/sw5100-btwifi.dtb",
+]
+
+SELUNA_OVERLAYS = [
+    "google/selene-nff-v2.0-overlay.dtbo",
+    "google/selene-nff-v2.1-overlay.dtbo",
+    "google/selene-proto-v1.0-overlay.dtbo",
+    "google/selene-proto-v1.1-overlay.dtbo",
+    "google/selene-evt-v1.0-overlay.dtbo",
+    "google/selene-evt-v1.5-overlay.dtbo",
+    "google/luna-nff-v2.0-overlay.dtbo",
+    "google/luna-nff-v2.1-overlay.dtbo",
+    "google/luna-proto-v1.0-overlay.dtbo",
+    "google/luna-proto-v1.1-overlay.dtbo",
+    "google/luna-evt-v1.0-overlay.dtbo",
+    "google/luna-evt-v1.5-overlay.dtbo",
+    "google/helios-nff-v2.0-overlay.dtbo",
+    "google/helios-nff-v2.1-overlay.dtbo",
+    "google/helios-proto-v1.0-overlay.dtbo",
+    "google/helios-proto-v1.1-overlay.dtbo",
+    "google/helios-evt-v1.0-overlay.dtbo",
+    "google/helios-evt-v1.5-overlay.dtbo",
+    "google/sol-nff-v2.0-overlay.dtbo",
+    "google/sol-nff-v2.1-overlay.dtbo",
+    "google/sol-proto-v1.0-overlay.dtbo",
+    "google/sol-proto-v1.1-overlay.dtbo",
+    "google/sol-evt-v1.0-overlay.dtbo",
+    "google/sol-evt-v1.5-overlay.dtbo",
+]
+
+define_sw5100_pixel_watch(
+    name = "seluna",
+    device_build_config = "build.config.seluna_bazel",
+    device_defconfig_fragment = "seluna_gki.fragment",
+    device_external_modules = SELUNA_EXTERNAL_MODULES,
+    device_gki_modules = SELUNA_GKI_MODULES,
+    device_tree_sources = "//private/devices/google/seluna/dts:seluna_dt_sources",
+    device_vendor_dlkm_blocklist = "vendor_dlkm.blocklist.seluna",
+    device_vendor_kernel_boot_modules = "vendor_kernel_boot_modules.seluna",
+    device_vendor_kernel_boot_recovery_modules = "vendor_kernel_boot_recovery_modules.seluna",
+    dtb_overlays = SELUNA_OVERLAYS,
+    dtbs = SELUNA_DTBS,
+    dtstree_target = "//private/devices/google/seluna/dts:seluna.dt",
+)
