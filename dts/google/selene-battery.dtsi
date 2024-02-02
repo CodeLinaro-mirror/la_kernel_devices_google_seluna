@@ -36,6 +36,10 @@
 		google,chg-termination-5v;
 };
 
+&google_bms {
+	google,soc_shutdown_offset = <3>;
+};
+
 &pm5100_charger {
 	qcom,fv-max-uv = <4480000>;
 	qcom,usb-icl-ua = <600000>;
