@@ -123,14 +123,6 @@
 	qcom,cdc-mic-bias-voltage = <1800000 1800000>;
 };
 
-&bluetooth {
-	status = "disabled";
-};
-
-&icnss {
-	status = "disabled";
-};
-
 &qupv3_se7_2uart_a {
 	status = "disabled";
 };
