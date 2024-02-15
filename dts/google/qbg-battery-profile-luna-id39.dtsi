@@ -1,7 +1,7 @@
 /*QBG Profiling Rev. 2.7*/
 
 qcom,qbg-battery-profile-luna-id39 {
-	qcom,battery-type = "SELENE_ID39K_6686424_GOOGLE_420MAH_MASTER_JUL11TH2023_ESR_REV7";
+	qcom,battery-type = "LUNA_ID39K_6686424_GOOGLE_420MAH_MASTER_JUL11TH2023_ESR_REV7";
 	qcom,batt-id-kohm = <39>;
 	qcom,capacity = <451>;
 	qcom,max-voltage-uv = <4480000>;
