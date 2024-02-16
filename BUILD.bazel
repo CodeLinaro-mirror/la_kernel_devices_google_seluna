@@ -23,7 +23,6 @@ SELUNA_EXTERNAL_MODULES = [
     "//private/google-modules/touch/novatek_nt38360/nt383x0:touch_nt383x0",
     "//private/google-modules/uwb/nxp/sr100",
     "//private/google-modules/wlan/syna/dhd4381",
-    # TODO: Enable once smblite-shim is fully supported "//private/google-modules/soc/msm/drivers/power/supply/google:google-smblite-hvdcp",
 ]
 
 SELUNA_GKI_MODULES = [
