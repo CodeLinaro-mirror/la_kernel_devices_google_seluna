@@ -107,7 +107,7 @@
 				qcom,mdss-dsi-off-command = [
 					15 00 00 00 00 00 02 ff 10 /* Page select */
 					05 00 00 00 00 00 01 28    /* Disp off */
-					05 00 00 00 00 00 01 10    /* Sleep in */
+					05 00 00 00 43 00 01 10    /* Sleep in, wait 67ms */
 				];
 				qcom,mdss-dsi-lp1-command-state = "dsi_hs_mode";
 				qcom,mdss-dsi-lp1-command = [
