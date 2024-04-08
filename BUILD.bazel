@@ -20,7 +20,7 @@ SELUNA_EXTERNAL_MODULES = [
     "//private/google-modules/bluetooth/broadcom",
     "//private/google-modules/rotary-encoders/ots_pat9126",
     "//private/google-modules/rotary-encoders/petc_input_filter",
-    "//private/google-modules/touch/novatek_nt38360/nt383x0:touch_nt383x0",
+    "//private/google-modules/touch/novatek/nt383x0:touch_nt383x0",
     "//private/google-modules/uwb/nxp/sr100",
     "//private/google-modules/wlan/syna/dhd4381",
 ]
