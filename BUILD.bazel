@@ -66,7 +66,7 @@ SELUNA_OVERLAYS = [
 
 define_sw5100_pixel_watch(
     name = "seluna",
-    device_build_config = "build.config.seluna_bazel",
+    device_build_config = "build.config.seluna",
     device_defconfig_fragment = "seluna_gki.fragment",
     device_external_modules = SELUNA_EXTERNAL_MODULES,
     device_gki_modules = SELUNA_GKI_MODULES,
