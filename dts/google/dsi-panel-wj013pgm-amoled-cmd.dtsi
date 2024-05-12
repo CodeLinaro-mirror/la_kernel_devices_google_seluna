@@ -42,6 +42,7 @@
 
 		qcom,platform-te-gpio = <&tlmm 73 0>;
 		qcom,panel-te-source = <0>;
+		qcom,panel-dimming-off-from-off-to-on-enable;
 
 		qcom,mdss-dsi-bl-pmic-control-type = "bl_ctrl_dcs";
 		qcom,mdss-dsi-bl-min-level = <1>;
@@ -174,6 +175,14 @@
 					15 00 00 00 00 00 02 ff 10 /* Page select */
 					15 00 00 00 00 00 02 76 77 /* Enable skip mode */
 					15 00 00 00 00 00 02 66 00 /* Leave HBM */
+				];
+				qcom,mdss-dsi-dimming-on-command = [
+					15 00 00 00 00 00 02 ff 10 /* Page select */
+					15 00 00 00 00 00 02 53 28 /* Enable dimming */
+				];
+				qcom,mdss-dsi-dimming-off-command = [
+					15 00 00 00 00 00 02 ff 10 /* Page select */
+					15 00 00 00 00 00 02 53 20 /* Disable dimming */
 				];
 			};
 		};
