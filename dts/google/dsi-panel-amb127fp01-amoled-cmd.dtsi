@@ -56,6 +56,8 @@
 		qcom,dsi-bl-inter-dbv-reg = <0x51>;
 		qcom,dsi-bl-hbm-dbv-reg = <0x63>;
 
+		qcom,mdss-dsi-mode-transition-time = <120>;
+
 		qcom,mdss-dsi-display-timings {
 			timing@0 {
 				qcom,mdss-dsi-panel-framerate = <60>;
@@ -140,7 +142,7 @@
 				];
 				qcom,mdss-dsi-nolp-command = [
 					15 00 00 00 00 00 02 ff 10 /* Page select */
-					05 00 00 00 00 00 01 38    /* Exit idle */
+					05 00 00 00 78 00 01 38    /* Exit idle, idle 120ms */
 				];
 				qcom,mdss-dsi-hbm-on-command = [
 					15 00 00 00 00 00 02 ff 10 /* Page select */
