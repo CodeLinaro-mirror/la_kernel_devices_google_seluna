@@ -82,9 +82,6 @@
 	/* DCP mode for float chargers */
 	qcom,float-option = <1>;
 
-	/* Always charge on SDP by ignoring ICL requests from USB stack */
-	google,sdp-icl-req-ignored;
-
 	/* Enable HVDCP3 (QC3) charger detection */
 	google,hvdcp3-detect-en;
 };
