@@ -19,6 +19,8 @@
 		pinctrl-names = "default", "sleep";
 		pinctrl-0  = <&uwb_gpio_in_active &uwb_gpio_out_active>;
 		pinctrl-1  = <&uwb_gpio_in_sleep &uwb_gpio_out_sleep>;
+		clocks = <&rpmcc RPM_SMD_CXO_D0>;
+		clock-names = "slow";
 	};
 };
 
