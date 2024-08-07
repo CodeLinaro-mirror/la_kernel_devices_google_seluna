@@ -54,6 +54,10 @@
 		novatek,nfc-debounce-ms = <40>;
 
 		novatek,mp-support-dt;
+
+		novatek,baseline-threshold-7809 = /bits/ 16 <1200>;  // Selene BOE
+		novatek,baseline-threshold-780A = /bits/ 16 <1200>;  // Selene SDC
+		novatek,baseline-threshold-780B = /bits/ 16 <1600>;  // Luna BOE
 	};
 };
 
