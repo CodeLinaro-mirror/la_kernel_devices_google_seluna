@@ -2,4 +2,5 @@
 #
 # Copyright (C) 2024 Google LLC
 
-build:seluna --//private/google-modules/soc/msm:msm_kernel_build=//private/devices/google/seluna:sw5100_seluna
+# TODO: b/361783887 - Remove this after build server stops using --config=$device
+build:seluna --//private/google-modules/soc/msm:msm_kernel_build=//private/google-modules/soc/msm:sw5100

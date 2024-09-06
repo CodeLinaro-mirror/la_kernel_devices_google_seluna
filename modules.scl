@@ -2,9 +2,6 @@
 
 """File containing information about kernel modules for Seluna."""
 
-SELUNA_GKI_MODULES = [
-]
-
 SELUNA_VENDOR_KERNEL_BOOT_MODULES = [
 ]
 
