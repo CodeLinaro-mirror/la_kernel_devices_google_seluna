@@ -4,6 +4,14 @@ load(
     "//private/google-modules/soc/msm:pixel_watch_utils.bzl",
     "define_sw5100_pixel_watch",
 )
+load(
+    ":modules.bzl",
+    "SELUNA_GKI_MODULES",
+    "SELUNA_VENDOR_DLKM_BLOCKLIST_MODULES",
+    "SELUNA_VENDOR_DLKM_MODULES",
+    "SELUNA_VENDOR_KERNEL_BOOT_MODULES",
+    "SELUNA_VENDOR_KERNEL_BOOT_RECOVERY_MODULES",
+)
 
 filegroup(
     name = "seluna.dt-bindings",
@@ -23,9 +31,6 @@ SELUNA_EXTERNAL_MODULES = [
     "//private/google-modules/touch/novatek/nt383x0:touch_nt383x0",
     "//private/google-modules/uwb/nxp/sr100",
     "//private/google-modules/wlan/syna/dhd4381",
-]
-
-SELUNA_GKI_MODULES = [
 ]
 
 SELUNA_DTBS = [
@@ -71,9 +76,10 @@ define_sw5100_pixel_watch(
     device_external_modules = SELUNA_EXTERNAL_MODULES,
     device_gki_modules = SELUNA_GKI_MODULES,
     device_tree_sources = "//private/devices/google/seluna/dts:seluna_dt_sources",
-    device_vendor_dlkm_blocklist = "vendor_dlkm.blocklist.seluna",
-    device_vendor_kernel_boot_modules = "vendor_kernel_boot_modules.seluna",
-    device_vendor_kernel_boot_recovery_modules = "vendor_kernel_boot_recovery_modules.seluna",
+    device_vendor_dlkm_blocklist = SELUNA_VENDOR_DLKM_BLOCKLIST_MODULES,
+    device_vendor_dlkm_modules = SELUNA_VENDOR_DLKM_MODULES,
+    device_vendor_kernel_boot_modules = SELUNA_VENDOR_KERNEL_BOOT_MODULES,
+    device_vendor_kernel_boot_recovery_modules = SELUNA_VENDOR_KERNEL_BOOT_RECOVERY_MODULES,
     dtb_overlays = SELUNA_OVERLAYS,
     dtbs = SELUNA_DTBS,
     dtstree_target = "//private/devices/google/seluna/dts:seluna.dt",
