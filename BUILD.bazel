@@ -13,16 +13,6 @@ load(
     "SELUNA_VENDOR_KERNEL_BOOT_RECOVERY_MODULES",
 )
 
-filegroup(
-    name = "seluna.dt-bindings",
-    srcs = glob([
-        "include/**",
-    ]),
-    visibility = [
-        "//private/devices/google/seluna/dts:__pkg__",
-    ],
-)
-
 SELUNA_EXTERNAL_MODULES = [
     "//private/google-modules/amplifiers/cs40l26",
     "//private/google-modules/bluetooth/broadcom",
@@ -71,8 +61,6 @@ SELUNA_OVERLAYS = [
 
 define_sw5100_pixel_watch(
     name = "seluna",
-    device_build_config = "build.config.seluna",
-    device_defconfig_fragment = "seluna_gki.fragment",
     device_external_modules = SELUNA_EXTERNAL_MODULES,
     device_gki_modules = SELUNA_GKI_MODULES,
     device_tree_sources = "//private/devices/google/seluna/dts:seluna_dt_sources",

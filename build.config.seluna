@@ -1,1 +1,0 @@
-DTC_INCLUDE="${DTC_INCLUDE} ${ROOT_DIR}/private/devices/google/seluna/include"
